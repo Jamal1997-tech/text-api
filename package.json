@@ -1,0 +1,20 @@
+{
+  "name": "text-api",
+  "version": "1.0.0",
+  "description": "API de génération de token",
+  "main": "index.js",
+  "scripts": {
+    "start": "vercel dev",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "Jamal Foyou Kenmoe",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/node": "^5.4.0"
+  },
+  "devDependencies": {
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
